@@ -1,6 +1,6 @@
-- nom :
-- prénom :
-- URL Netlify :
+- nom : Yalcin-Collins
+- prénom : Erol
+- URL Netlify : https://curious-starlight-009ce1.netlify.app
 
 # Travail
 
